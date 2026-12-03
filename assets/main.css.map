@@ -3,10 +3,10 @@
 	"file": "main.css",
 	"sources": [
 		"main.scss",
-		"vendor/bundle/ruby/3.1.0/gems/jekyll-whiteglass-1.11.1/_sass/whiteglass.scss",
-		"vendor/bundle/ruby/3.1.0/gems/jekyll-whiteglass-1.11.1/_sass/whiteglass/_base.scss",
-		"vendor/bundle/ruby/3.1.0/gems/jekyll-whiteglass-1.11.1/_sass/whiteglass/_layout.scss",
-		"vendor/bundle/ruby/3.1.0/gems/jekyll-whiteglass-1.11.1/_sass/whiteglass/_syntax-highlighting.scss"
+		"vendor/bundle/ruby/3.4.0/gems/jekyll-whiteglass-1.11.1/_sass/whiteglass.scss",
+		"vendor/bundle/ruby/3.4.0/gems/jekyll-whiteglass-1.11.1/_sass/whiteglass/_base.scss",
+		"vendor/bundle/ruby/3.4.0/gems/jekyll-whiteglass-1.11.1/_sass/whiteglass/_layout.scss",
+		"vendor/bundle/ruby/3.4.0/gems/jekyll-whiteglass-1.11.1/_sass/whiteglass/_syntax-highlighting.scss"
 	],
 	"sourcesContent": [
 		"///imports gems/gems/jekyll-whiteglass-1.11.1/assets/main.scss ?\n///bundle show whiteglass: /gems/gems/jekyll-whiteglass-1.11.1\n/// \n/// i think: <gem_path>/assets/main.scss -> <gem_path>/_sass/whiteglass.scss -> <gem_path>/_sass/whiteglass/base + layout + syntax highlight\n\n@import \"whiteglass\"; \n\nul#markdown-toc {\n    list-style:none;\n    margin-left: 0px;\n}\n",

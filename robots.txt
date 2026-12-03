@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://axucar.ca/sitemap.xml
+Sitemap: https://cdx1.ca/sitemap.xml

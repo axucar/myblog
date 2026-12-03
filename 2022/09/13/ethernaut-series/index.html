@@ -14,10 +14,10 @@
   
 
   <link rel="stylesheet" href="/assets/main.css">
-  <link rel="canonical" href="https://axucar.ca/2022/09/13/ethernaut-series/">
+  <link rel="canonical" href="https://cdx1.ca/2022/09/13/ethernaut-series/">
   
   
-  <link rel="alternate" type="application/rss+xml" title="Carlos Xu" href="https://axucar.ca/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Carlos Xu" href="https://cdx1.ca/feed.xml">
 
   <script>
 MathJax = {
@@ -42,15 +42,15 @@ MathJax = {
 <meta property="og:locale" content="en_US" />
 <meta name="description" content="Ethernaut is a Solidity game where each level needs to be “hacked” by finding some vulnerability in an Ethereum smart contract. I found this to be an engaging way to learn the basics behind Ethereum smart contracts. Currently, there are 27 levels of varying difficulty. Below are brief notes on how I completed each level. While there are already many solution write-ups out there, most use Hardhat while this writeup uses Foundry (see previous blog) to test and interact with the game." />
 <meta property="og:description" content="Ethernaut is a Solidity game where each level needs to be “hacked” by finding some vulnerability in an Ethereum smart contract. I found this to be an engaging way to learn the basics behind Ethereum smart contracts. Currently, there are 27 levels of varying difficulty. Below are brief notes on how I completed each level. While there are already many solution write-ups out there, most use Hardhat while this writeup uses Foundry (see previous blog) to test and interact with the game." />
-<link rel="canonical" href="https://axucar.ca/2022/09/13/ethernaut-series/" />
-<meta property="og:url" content="https://axucar.ca/2022/09/13/ethernaut-series/" />
+<link rel="canonical" href="https://cdx1.ca/2022/09/13/ethernaut-series/" />
+<meta property="og:url" content="https://cdx1.ca/2022/09/13/ethernaut-series/" />
 <meta property="og:site_name" content="Carlos Xu" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2022-09-13T00:00:00+00:00" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="Ethernaut Series: Part I" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Carlos Xu"},"dateModified":"2022-09-13T00:00:00+00:00","datePublished":"2022-09-13T00:00:00+00:00","description":"Ethernaut is a Solidity game where each level needs to be “hacked” by finding some vulnerability in an Ethereum smart contract. I found this to be an engaging way to learn the basics behind Ethereum smart contracts. Currently, there are 27 levels of varying difficulty. Below are brief notes on how I completed each level. While there are already many solution write-ups out there, most use Hardhat while this writeup uses Foundry (see previous blog) to test and interact with the game.","headline":"Ethernaut Series: Part I","mainEntityOfPage":{"@type":"WebPage","@id":"https://axucar.ca/2022/09/13/ethernaut-series/"},"url":"https://axucar.ca/2022/09/13/ethernaut-series/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Carlos Xu"},"dateModified":"2022-09-13T00:00:00+00:00","datePublished":"2022-09-13T00:00:00+00:00","description":"Ethernaut is a Solidity game where each level needs to be “hacked” by finding some vulnerability in an Ethereum smart contract. I found this to be an engaging way to learn the basics behind Ethereum smart contracts. Currently, there are 27 levels of varying difficulty. Below are brief notes on how I completed each level. While there are already many solution write-ups out there, most use Hardhat while this writeup uses Foundry (see previous blog) to test and interact with the game.","headline":"Ethernaut Series: Part I","mainEntityOfPage":{"@type":"WebPage","@id":"https://cdx1.ca/2022/09/13/ethernaut-series/"},"url":"https://cdx1.ca/2022/09/13/ethernaut-series/"}</script>
 <!-- End Jekyll SEO tag -->
 
 
@@ -61,7 +61,7 @@ MathJax = {
   
   <meta property="og:title" content="Ethernaut Series: Part I">
   <meta property="og:site_name" content="Carlos Xu">
-  <meta property="og:url" content="https://axucar.ca/2022/09/13/ethernaut-series/">
+  <meta property="og:url" content="https://cdx1.ca/2022/09/13/ethernaut-series/">
   <meta property="og:description" content="Ethernaut is a Solidity game where each level needs to be “hacked” by finding some vulnerability in an Ethereum smart contract. I found this to be an engaging way to learn the basics behind Ethereum smart contracts. Currently, there are 27 levels of varying difficulty. Below are brief notes on how I completed each level. While there are already many solution write-ups out there, most use Hardhat while this writeup uses Foundry (see previous blog) to test and interact with the game.">
   
   
@@ -153,7 +153,7 @@ MathJax = {
   <li><a href="#gatekeeper-one" id="markdown-toc-gatekeeper-one">Gatekeeper One</a></li>
   <li><a href="#gatekeeper-two" id="markdown-toc-gatekeeper-two">Gatekeeper Two</a></li>
 </ul>
-<p><a href="https://ethernaut.openzeppelin.com/">Ethernaut </a> is a Solidity game where each level needs to be “hacked” by finding some vulnerability in an Ethereum smart contract. I found this to be an engaging way to learn the basics behind Ethereum smart contracts. Currently, there are 27 levels of varying difficulty. Below are brief notes on how I completed each level. While there are already many solution write-ups out there, most use Hardhat while this writeup uses Foundry (see <a href="http://axucar.ca/2022/09/09/foundryexplain/">previous blog</a>) to test and interact with the game.</p>
+<p><a href="https://ethernaut.openzeppelin.com/">Ethernaut </a> is a Solidity game where each level needs to be “hacked” by finding some vulnerability in an Ethereum smart contract. I found this to be an engaging way to learn the basics behind Ethereum smart contracts. Currently, there are 27 levels of varying difficulty. Below are brief notes on how I completed each level. While there are already many solution write-ups out there, most use Hardhat while this writeup uses Foundry (see <a href="/2022/09/09/foundryexplain/">previous blog</a>) to test and interact with the game.</p>
 
 <hr />
 <h1 id="fallback">Fallback</h1>
@@ -546,7 +546,7 @@ As for <code class="language-plaintext highlighter-rouge">gateThree</code>, we n
   </li>
 </ul>
 
-<p>As shown below, you can use <code class="language-plaintext highlighter-rouge">console.log</code> as done in my <a href="https://github.com/axucar/ethernaut-forge/blob/main/test_archive/GatekeeperOne.t.sol#L19-L22">test script</a> to verify that the key works. See <a href="http://axucar.ca/2022/09/09/foundryexplain/#test-locally-using-foundry">previous blog</a> on how to run Foundry tests locally for debugging purposes by forking the live testnet.</p>
+<p>As shown below, you can use <code class="language-plaintext highlighter-rouge">console.log</code> as done in my <a href="https://github.com/axucar/ethernaut-forge/blob/main/test_archive/GatekeeperOne.t.sol#L19-L22">test script</a> to verify that the key works. See <a href="/2022/09/09/foundryexplain/#test-locally-using-foundry">previous blog</a> on how to run Foundry tests locally for debugging purposes by forking the live testnet.</p>
 
 <div class="language-solidity highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1">// test/GatekeeperOne.t.sol
 </span><span class="k">pragma</span> <span class="n">solidity</span> <span class="o">^</span><span class="mf">0.8</span><span class="p">.</span><span class="mi">10</span><span class="p">;</span>
