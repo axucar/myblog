@@ -6,7 +6,7 @@ categories:
 ---
 * TOC 
 {:toc}
-This is the second half of the [Ethernaut](https://ethernaut.openzeppelin.com/) series notes on how I solved each level using Foundry. For the first half, please see the [previous post](http://axucar.ca/2022/09/13/ethernaut-series/). The contracts deployed to solve the challenges, as well as test scripts, can be found on my [Github](https://github.com/axucar/ethernaut-foundry/).
+This is the second half of the [Ethernaut](https://ethernaut.openzeppelin.com/) series notes on how I solved each level using Foundry. For the first half, please see the [previous post](/2022/09/13/ethernaut-series/). The contracts deployed to solve the challenges, as well as test scripts, can be found on my [Github](https://github.com/axucar/ethernaut-foundry/).
 
 ****
 # Naught Coin

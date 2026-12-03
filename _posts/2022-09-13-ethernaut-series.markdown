@@ -6,7 +6,7 @@ categories:
 ---
 * TOC 
 {:toc}
-[Ethernaut ](https://ethernaut.openzeppelin.com/) is a Solidity game where each level needs to be "hacked" by finding some vulnerability in an Ethereum smart contract. I found this to be an engaging way to learn the basics behind Ethereum smart contracts. Currently, there are 27 levels of varying difficulty. Below are brief notes on how I completed each level. While there are already many solution write-ups out there, most use Hardhat while this writeup uses Foundry (see [previous blog](http://axucar.ca/2022/09/09/foundryexplain/)) to test and interact with the game.
+[Ethernaut ](https://ethernaut.openzeppelin.com/) is a Solidity game where each level needs to be "hacked" by finding some vulnerability in an Ethereum smart contract. I found this to be an engaging way to learn the basics behind Ethereum smart contracts. Currently, there are 27 levels of varying difficulty. Below are brief notes on how I completed each level. While there are already many solution write-ups out there, most use Hardhat while this writeup uses Foundry (see [previous blog](/2022/09/09/foundryexplain/)) to test and interact with the game.
 
 ****
 # Fallback
@@ -327,7 +327,7 @@ As for `gateThree`, we need a `bytes8` key (16 hex characters) satisfying each o
 - `uint32(uint64(_gateKey)) != uint64(_gateKey)` implies that the last 8 hex characters of the key cannot equal the full 16 hex characters
     - `0xFFFFFFFF0000a9E1` as the final `_gateKey` satisfies this, since `0xFFFFFFFF0000a9E1 != 0x0000a9E1`
 
-As shown below, you can use `console.log` as done in my [test script](https://github.com/axucar/ethernaut-forge/blob/main/test_archive/GatekeeperOne.t.sol#L19-L22) to verify that the key works. See [previous blog](http://axucar.ca/2022/09/09/foundryexplain/#test-locally-using-foundry) on how to run Foundry tests locally for debugging purposes by forking the live testnet.
+As shown below, you can use `console.log` as done in my [test script](https://github.com/axucar/ethernaut-forge/blob/main/test_archive/GatekeeperOne.t.sol#L19-L22) to verify that the key works. See [previous blog](/2022/09/09/foundryexplain/#test-locally-using-foundry) on how to run Foundry tests locally for debugging purposes by forking the live testnet.
 
 ```solidity
 // test/GatekeeperOne.t.sol

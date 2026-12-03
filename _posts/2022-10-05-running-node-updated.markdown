@@ -6,7 +6,7 @@ categories:
 ---
 * TOC 
 {:toc}
-My original [post](http://axucar.ca/2022/08/03/running-geth-node/) on setting up a local node using Geth no longer works after the [Merge](https://geth.ethereum.org/docs/interface/merge). Node operators now need to run both a consensus client in addition to the execution client (such as Geth). This post describes how I setup Geth and Prysm (one of the 5 consensus clients) using a Docker Compose script. After experimenting with installation via Ubuntu PPA, I found this method to be more elegant.
+My original [post](/2022/08/03/running-geth-node/) on setting up a local node using Geth no longer works after the [Merge](https://geth.ethereum.org/docs/interface/merge). Node operators now need to run both a consensus client in addition to the execution client (such as Geth). This post describes how I setup Geth and Prysm (one of the 5 consensus clients) using a Docker Compose script. After experimenting with installation via Ubuntu PPA, I found this method to be more elegant.
 
 ## Approach
 

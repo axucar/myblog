@@ -109,7 +109,7 @@ Testing locally is crucial for debugging since we can print `console.log()` stat
 Command: `forge test -vvvv --rpc-url $ETH_RPC_URL`
 
 - In my case, `$ETH_RPC_URL` was `'http://localhost:3333'`
-    - I use [SSH tunnelling](http://axucar.ca/2022/08/03/running-geth-node/#ssh-tunneling-local-port-forwarding) from a remote machine to my laptop so the `$ETH_RPC_URL` is `'http://localhost:3333'` instead of the usual `localhost:8545`, when node is running on local machine (local port of 3333 is chosen arbitrarily)
+    - I use [SSH tunnelling](/2022/08/03/running-geth-node/#ssh-tunneling-local-port-forwarding) from a remote machine to my laptop so the `$ETH_RPC_URL` is `'http://localhost:3333'` instead of the usual `localhost:8545`, when node is running on local machine (local port of 3333 is chosen arbitrarily)
         - As reminder, SSH tunnelling is done through `ssh -L localhost:3333:localhost:8545 remote_machinename@remote_ip`
 - Appending `--rpc-url $ETH_RPC_URL` runs the tests on a forked environment at the highest synced block in the provided RPC node endpoint, simulating state changes as if contracts were deployed, without writing permanent changes to the blockchain
     - Optionally, `--fork-block-number <block_num>` can also be used to further specify a precise block height, where `block_num` is something like 7382818 for Goerli. This was useful for testing since the challenge contract was being modified by others (writing to the `winner` array), and I had hard-coded a length (31) for the array in the test script.
