@@ -13,6 +13,11 @@ gem "jekyll", "~> 4.2.2"
 gem "jekyll-whiteglass"
 gem 'jemoji'
 gem "jekyll-seo-tag"
+# Required by Jekyll and its plugins on Ruby 3.4.
+gem "csv"
+gem "base64"
+gem "bigdecimal"
+gem "mutex_m"
 
 # If you want to use GitHub Pages, remove the "gem "jekyll"" above and
 # uncomment the line below. To upgrade, run `bundle update github-pages`.
