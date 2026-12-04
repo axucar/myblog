@@ -3,10 +3,10 @@
   <generator uri="http://jekyllrb.com" version="4.2.2">Jekyll</generator>
   
   
-  <link href="https://cdx1.ca/feed.xml" rel="self" type="application/atom+xml" />
-  <link href="https://cdx1.ca/" rel="alternate" type="text/html" />
-  <updated>2026-12-03T05:39:11+00:00</updated>
-  <id>https://cdx1.ca//</id>
+  <link href="https://cdxu.ca/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://cdxu.ca/" rel="alternate" type="text/html" />
+  <updated>2026-12-04T06:20:43+00:00</updated>
+  <id>https://cdxu.ca//</id>
 
   
     <title type="html">Carlos Xu</title>
@@ -31,12 +31,12 @@
       <title type="html">Telegram Event Monitor</title>
       
       
-      <link href="https://cdx1.ca/2022/12/21/telegram-event-monitor/" rel="alternate" type="text/html" title="Telegram Event Monitor" />
+      <link href="https://cdxu.ca/2022/12/21/telegram-event-monitor/" rel="alternate" type="text/html" title="Telegram Event Monitor" />
       
       <published>2022-12-21T00:00:00+00:00</published>
       <updated>2022-12-21T00:00:00+00:00</updated>
-      <id>https://cdx1.ca/2022/12/21/telegram-event-monitor</id>
-      <content type="html" xml:base="https://cdx1.ca/2022/12/21/telegram-event-monitor/">&lt;ul id=&quot;markdown-toc&quot;&gt;
+      <id>https://cdxu.ca/2022/12/21/telegram-event-monitor</id>
+      <content type="html" xml:base="https://cdxu.ca/2022/12/21/telegram-event-monitor/">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#prerequisites&quot; id=&quot;markdown-toc-prerequisites&quot;&gt;Prerequisites&lt;/a&gt;    &lt;ul&gt;
       &lt;li&gt;&lt;a href=&quot;#asyncio-library&quot; id=&quot;markdown-toc-asyncio-library&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;asyncio&lt;/code&gt; library&lt;/a&gt;&lt;/li&gt;
       &lt;li&gt;&lt;a href=&quot;#websockets-library&quot; id=&quot;markdown-toc-websockets-library&quot;&gt;&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;websockets&lt;/code&gt; library&lt;/a&gt;&lt;/li&gt;
@@ -495,12 +495,12 @@ m(\textbf{x},i) &amp;amp;\equiv \texttt{KEC}(\text{x})[i,i+1] \text{ mod 2048}
       <title type="html">Flash Loans for Arbitrage</title>
       
       
-      <link href="https://cdx1.ca/2022/11/29/flashloanswap/" rel="alternate" type="text/html" title="Flash Loans for Arbitrage" />
+      <link href="https://cdxu.ca/2022/11/29/flashloanswap/" rel="alternate" type="text/html" title="Flash Loans for Arbitrage" />
       
       <published>2022-11-29T00:00:00+00:00</published>
       <updated>2022-11-29T00:00:00+00:00</updated>
-      <id>https://cdx1.ca/2022/11/29/flashloanswap</id>
-      <content type="html" xml:base="https://cdx1.ca/2022/11/29/flashloanswap/">&lt;ul id=&quot;markdown-toc&quot;&gt;
+      <id>https://cdxu.ca/2022/11/29/flashloanswap</id>
+      <content type="html" xml:base="https://cdxu.ca/2022/11/29/flashloanswap/">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#uni-weth-lp&quot; id=&quot;markdown-toc-uni-weth-lp&quot;&gt;UNI-WETH LP&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#amm-math&quot; id=&quot;markdown-toc-amm-math&quot;&gt;AMM Math&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#calculate-arb-profit&quot; id=&quot;markdown-toc-calculate-arb-profit&quot;&gt;Calculate Arb Profit&lt;/a&gt;&lt;/li&gt;
@@ -1055,12 +1055,12 @@ opens a Python console with our local network forked at &lt;code class=&quot;lan
       <title type="html">Running local node (post-merge)</title>
       
       
-      <link href="https://cdx1.ca/2022/10/05/running-node-updated/" rel="alternate" type="text/html" title="Running local node (post-merge)" />
+      <link href="https://cdxu.ca/2022/10/05/running-node-updated/" rel="alternate" type="text/html" title="Running local node (post-merge)" />
       
       <published>2022-10-05T00:00:00+00:00</published>
       <updated>2022-10-05T00:00:00+00:00</updated>
-      <id>https://cdx1.ca/2022/10/05/running-node-updated</id>
-      <content type="html" xml:base="https://cdx1.ca/2022/10/05/running-node-updated/">&lt;ul id=&quot;markdown-toc&quot;&gt;
+      <id>https://cdxu.ca/2022/10/05/running-node-updated</id>
+      <content type="html" xml:base="https://cdxu.ca/2022/10/05/running-node-updated/">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#approach&quot; id=&quot;markdown-toc-approach&quot;&gt;Approach&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#docker-compose&quot; id=&quot;markdown-toc-docker-compose&quot;&gt;Docker Compose&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#run-script&quot; id=&quot;markdown-toc-run-script&quot;&gt;Run Script&lt;/a&gt;&lt;/li&gt;
@@ -1287,12 +1287,12 @@ Status: active
       <title type="html">Ethernaut Series: Part II</title>
       
       
-      <link href="https://cdx1.ca/2022/09/14/ethernaut-series-2/" rel="alternate" type="text/html" title="Ethernaut Series: Part II" />
+      <link href="https://cdxu.ca/2022/09/14/ethernaut-series-2/" rel="alternate" type="text/html" title="Ethernaut Series: Part II" />
       
       <published>2022-09-14T00:00:00+00:00</published>
       <updated>2022-09-14T00:00:00+00:00</updated>
-      <id>https://cdx1.ca/2022/09/14/ethernaut-series-2</id>
-      <content type="html" xml:base="https://cdx1.ca/2022/09/14/ethernaut-series-2/">&lt;ul id=&quot;markdown-toc&quot;&gt;
+      <id>https://cdxu.ca/2022/09/14/ethernaut-series-2</id>
+      <content type="html" xml:base="https://cdxu.ca/2022/09/14/ethernaut-series-2/">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#naught-coin&quot; id=&quot;markdown-toc-naught-coin&quot;&gt;Naught Coin&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#preservation&quot; id=&quot;markdown-toc-preservation&quot;&gt;Preservation&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#recovery&quot; id=&quot;markdown-toc-recovery&quot;&gt;Recovery&lt;/a&gt;&lt;/li&gt;
@@ -1990,12 +1990,12 @@ It is the keccak256 hash of “eip1967.proxy.implementation” minus 1
       <title type="html">Ethernaut Series: Part I</title>
       
       
-      <link href="https://cdx1.ca/2022/09/13/ethernaut-series/" rel="alternate" type="text/html" title="Ethernaut Series: Part I" />
+      <link href="https://cdxu.ca/2022/09/13/ethernaut-series/" rel="alternate" type="text/html" title="Ethernaut Series: Part I" />
       
       <published>2022-09-13T00:00:00+00:00</published>
       <updated>2022-09-13T00:00:00+00:00</updated>
-      <id>https://cdx1.ca/2022/09/13/ethernaut-series</id>
-      <content type="html" xml:base="https://cdx1.ca/2022/09/13/ethernaut-series/">&lt;ul id=&quot;markdown-toc&quot;&gt;
+      <id>https://cdxu.ca/2022/09/13/ethernaut-series</id>
+      <content type="html" xml:base="https://cdxu.ca/2022/09/13/ethernaut-series/">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#fallback&quot; id=&quot;markdown-toc-fallback&quot;&gt;Fallback&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#fallout&quot; id=&quot;markdown-toc-fallout&quot;&gt;Fallout&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#coin-flip&quot; id=&quot;markdown-toc-coin-flip&quot;&gt;Coin Flip&lt;/a&gt;&lt;/li&gt;
@@ -2562,12 +2562,12 @@ For &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;gateTwo()
       <title type="html">Foundry for Ethereum Contracts</title>
       
       
-      <link href="https://cdx1.ca/2022/09/09/foundryexplain/" rel="alternate" type="text/html" title="Foundry for Ethereum Contracts" />
+      <link href="https://cdxu.ca/2022/09/09/foundryexplain/" rel="alternate" type="text/html" title="Foundry for Ethereum Contracts" />
       
       <published>2022-09-09T00:00:00+00:00</published>
       <updated>2022-09-09T00:00:00+00:00</updated>
-      <id>https://cdx1.ca/2022/09/09/foundryexplain</id>
-      <content type="html" xml:base="https://cdx1.ca/2022/09/09/foundryexplain/">&lt;ul id=&quot;markdown-toc&quot;&gt;
+      <id>https://cdxu.ca/2022/09/09/foundryexplain</id>
+      <content type="html" xml:base="https://cdxu.ca/2022/09/09/foundryexplain/">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#foundry&quot; id=&quot;markdown-toc-foundry&quot;&gt;Foundry&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#challenge-contract&quot; id=&quot;markdown-toc-challenge-contract&quot;&gt;Challenge contract&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#test-locally-using-foundry&quot; id=&quot;markdown-toc-test-locally-using-foundry&quot;&gt;Test locally using Foundry&lt;/a&gt;&lt;/li&gt;
@@ -2860,12 +2860,12 @@ Thus, the above suffices to prove that the owner of the private key for &lt;code
       <title type="html">Uniswap, Geth, SSH</title>
       
       
-      <link href="https://cdx1.ca/2022/08/03/running-geth-node/" rel="alternate" type="text/html" title="Uniswap, Geth, SSH" />
+      <link href="https://cdxu.ca/2022/08/03/running-geth-node/" rel="alternate" type="text/html" title="Uniswap, Geth, SSH" />
       
       <published>2022-08-03T00:00:00+00:00</published>
       <updated>2022-08-03T00:00:00+00:00</updated>
-      <id>https://cdx1.ca/2022/08/03/running-geth-node</id>
-      <content type="html" xml:base="https://cdx1.ca/2022/08/03/running-geth-node/">&lt;ul id=&quot;markdown-toc&quot;&gt;
+      <id>https://cdxu.ca/2022/08/03/running-geth-node</id>
+      <content type="html" xml:base="https://cdxu.ca/2022/08/03/running-geth-node/">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#get-started-with-geth&quot; id=&quot;markdown-toc-get-started-with-geth&quot;&gt;Get started with Geth&lt;/a&gt;    &lt;ul&gt;
       &lt;li&gt;&lt;a href=&quot;#syncing&quot; id=&quot;markdown-toc-syncing&quot;&gt;Syncing&lt;/a&gt;&lt;/li&gt;
       &lt;li&gt;&lt;a href=&quot;#json-rpc-server&quot; id=&quot;markdown-toc-json-rpc-server&quot;&gt;JSON-RPC Server&lt;/a&gt;&lt;/li&gt;
@@ -3055,12 +3055,12 @@ See this &lt;a href=&quot;https://www.ssh.com/academy/ssh/tunneling/example&quot
       <title type="html">Creating this blog</title>
       
       
-      <link href="https://cdx1.ca/2022/04/26/create-jekyll-blog/" rel="alternate" type="text/html" title="Creating this blog" />
+      <link href="https://cdxu.ca/2022/04/26/create-jekyll-blog/" rel="alternate" type="text/html" title="Creating this blog" />
       
       <published>2022-04-26T00:00:00+00:00</published>
       <updated>2022-04-26T00:00:00+00:00</updated>
-      <id>https://cdx1.ca/2022/04/26/create-jekyll-blog</id>
-      <content type="html" xml:base="https://cdx1.ca/2022/04/26/create-jekyll-blog/">&lt;ul id=&quot;markdown-toc&quot;&gt;
+      <id>https://cdxu.ca/2022/04/26/create-jekyll-blog</id>
+      <content type="html" xml:base="https://cdxu.ca/2022/04/26/create-jekyll-blog/">&lt;ul id=&quot;markdown-toc&quot;&gt;
   &lt;li&gt;&lt;a href=&quot;#installation&quot; id=&quot;markdown-toc-installation&quot;&gt;Installation&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#using-jekyll&quot; id=&quot;markdown-toc-using-jekyll&quot;&gt;Using Jekyll&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;a href=&quot;#github-pages&quot; id=&quot;markdown-toc-github-pages&quot;&gt;Github Pages&lt;/a&gt;    &lt;ul&gt;
